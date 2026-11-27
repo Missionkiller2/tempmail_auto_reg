@@ -5,7 +5,6 @@
 Esc назад.
 
 ```bat
-cd C:\Users\Mission\Desktop\tempmail
 python tempmail.py
 ```
 
