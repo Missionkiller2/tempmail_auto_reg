@@ -1,0 +1,9 @@
+{
+  "blacklist": [],
+  "whitelist": [],
+  "poll_interval": 15.0,
+  "request_timeout": 30,
+  "max_create_attempts": 10,
+  "delay_between_creates": 10.0,
+  "max_rate_wait": 5.0
+}
